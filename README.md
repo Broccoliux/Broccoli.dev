@@ -105,6 +105,4 @@ This works for the HTML pages, but the AI chat, Hackatime auth, and lead capture
 
 # Made my Broccoli for Broccoli.
 
-U like it? Star it.
-
-utui
+we gonna get domain relly soon
