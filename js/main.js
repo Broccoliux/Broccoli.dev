@@ -248,7 +248,7 @@ new Typed("#element", {
   strings: [
     "AI/ML Engineering",
     "Embedded Systems Developing",
-    "IOT Engineering", "yapper"
+    "IOT Engineering", "yapping"
   ],
   typeSpeed: 35,
   backSpeed: 35,
